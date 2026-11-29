@@ -37,5 +37,6 @@ The simulation will include:
 - **Icebergs:** Obstacles that block movement.
 - **Danger Zones:** Cells with higher movement costs (planned).
 
+<img width="812" height="699" alt="image" src="https://github.com/user-attachments/assets/1dc4fc3d-4e49-4a9d-bd46-683679357256" />
 
 *Finding the safest path beyond the icebergs.* 🚢
