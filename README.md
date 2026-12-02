@@ -38,5 +38,8 @@ The simulation will include:
 - **Danger Zones:** Cells with higher movement costs (planned).
 
 <img width="812" height="699" alt="image" src="https://github.com/user-attachments/assets/1dc4fc3d-4e49-4a9d-bd46-683679357256" />
+<img width="809" height="714" alt="image" src="https://github.com/user-attachments/assets/8ade5db3-d56c-4fef-b47e-46b70e188c21" />
+<img width="811" height="699" alt="image" src="https://github.com/user-attachments/assets/99b9d758-ffa3-4654-a6dd-7514d1e6a2e6" />
+
 
 *Finding the safest path beyond the icebergs.* 🚢
