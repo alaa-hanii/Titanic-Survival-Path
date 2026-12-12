@@ -127,9 +127,8 @@ Cells are `(col, row)` tuples. The interface calculates the cost and the running
 
 | Member | Contribution |
 |---|---|
-| Rana Saeed | Environment, map generator, and UI (`ship_env.py`) |
+| Rana Saeed | Environment, DFS |
 | Alaa Hany | BFS |
-| Seif Ghazy | DFS |
 | Seif Ghazy | DLS |
 | Mohamed Ibrahim | UCS |
 | Fouad Mohamed | Greedy |
