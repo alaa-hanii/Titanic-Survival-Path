@@ -24,6 +24,9 @@ The project runs classic search algorithms on the same map, animates how each on
   <img width="32%" alt="image" src="https://github.com/user-attachments/assets/f37e67ed-87a1-4ba4-a1d5-f0e12098ea08" />
   <img width="32%" alt="image" src="https://github.com/user-attachments/assets/921f5fd0-5c77-4cfd-896e-19ac8b32afcf" />
 </p>
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/cb007144-21c7-4ca5-bce9-4a9d65d9a19f" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f37e67ed-87a1-4ba4-a1d5-f0e12098ea08" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/921f5fd0-5c77-4cfd-896e-19ac8b32afcf" />
 
 ## Search Algorithms
 
