@@ -307,7 +307,7 @@ class SearchResult:
 
 AlgorithmFn = Callable[[Environment], SearchResult]
 
-ALGORITHM_NAMES = ["BFS", "DFS", "DLS", "UCS", "A*", "Greedy", "IDS"]
+ALGORITHM_NAMES = ["BFS", "DFS", "DLS", "UCS", "A*", "Greedy"]
 ALGORITHMS: Dict[str, AlgorithmFn] = {}
 
 DESCRIPTIONS = {
